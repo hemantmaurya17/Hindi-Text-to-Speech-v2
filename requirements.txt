@@ -1,0 +1,11 @@
+# use this requirement file if not usong conda, but pip
+# create the tts-hs-hifigan virtual environment using "python3 -m venv tts-hs-hifigan" > "source tts-hs-hifigan/bin/activate" > "pip install -r requi
+torch==1.13.1
+librosa==0.9.2
+numpy==1.21.6
+scipy==1.7.3
+flask==2.2.2
+espnet==202209
+soundfile==0.11.0
+tqdm==4.64.1
+pyworld==0.3.2
