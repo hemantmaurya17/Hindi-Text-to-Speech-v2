@@ -22,7 +22,7 @@ Hindi, English, Bengali, Tamil, Telugu, Marathi, Gujarati, Punjabi, Urdu, Kannad
 - Language folders – Text & phoneme processing
 
 ## Requirements
-Python 3.8+
+Python 3.7+
 
 ## Installation
 ```bash
